@@ -46,7 +46,7 @@ jobs:
         with:
           persist-credentials: false
       - name: setup nix
-        uses: ./.github/actions/setup-nix
+        uses: $/.github/actions/setup-nix
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
       - run: nix flake check
@@ -62,7 +62,7 @@ jobs:
         with:
           persist-credentials: false
       - name: setup nix
-        uses: ./.github/actions/setup-nix
+        uses: $/.github/actions/setup-nix
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
       - name: check actions
@@ -78,7 +78,7 @@ jobs:
         with:
           persist-credentials: false
       - name: setup nix
-        uses: ./.github/actions/setup-nix
+        uses: $/.github/actions/setup-nix
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
       - run: nix run .#check-deno
@@ -94,7 +94,7 @@ jobs:
         with:
           persist-credentials: false
       - name: setup nix
-        uses: ./.github/actions/setup-nix
+        uses: $/.github/actions/setup-nix
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
       - name: Validate renovate config
